@@ -1,0 +1,1 @@
+This functionality allows the user to log into the the system to be able to report a problem. The program checks to verify whether the users details are available in the database and gives feedback. it prints "login successful" if the what the user enters matches the values in the database and "login not successful" if the data entered is not available in the database. 
