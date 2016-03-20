@@ -1,0 +1,2 @@
+The admin page allows authenticated users to login to the app and make some updates. It takes in the username and password and check against them in the database. If the details exist in the DB the user is given permission else not! 
+The database design consist of the following tables; Lab, users, ITpersonnel, labEquipment, and Equipment. The lab equipment is a relationship table for the lab and equipment. It enables us know which equipment belongs to which lab. All other entities are strong entities.
