@@ -1,1 +1,5 @@
 The equipment interface shows a tabular representation of every equipment and its relating data entered in the database. The heading of the table include; equipment serial number, equipment name, quantity, lab number, edit and delete. The first four represent the attributes of an equipment while the edit and delete are referential links. When the edit link is clicked, it takes the user to the edit equipment interface and the delete link automatically deletes the corresponding row of data. At the bottom part of the interface is an add equipment referential link. When it is clicked, it takes the user to the add equipment interface.
+
+ Search Equipment Ajax:
+This search equipment page allows users(administrators) to search for various equipment by entering the name of the equipment and clicking on the search button.  The request is then sent to the database so that the information can be retrieved. Once the database finish processing it will display confirmation result and then the interface will be updated with the search results.
+
