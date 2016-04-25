@@ -1,0 +1,2 @@
+# FUNCTIONAL REQUIREMENT: SEARCHING
+Administrators are welcomed to the home page of the equipment. From this page navigation can be done to the other pages using the header. the search button with a search box for searching for an equipment is in the center of the page. To search for an equipment, users can simply enter the name of any equipment in the search box which will be sent to the database for accessing. Users should expect a message on the screen giving confirmation of search result.   
